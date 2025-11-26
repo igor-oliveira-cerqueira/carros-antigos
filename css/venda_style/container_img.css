@@ -1,0 +1,32 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* container para a imagem */
+.container_img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 75%;
+}
+
+/* Responsividade para tablets */
+@media (max-width: 900px) {
+    .container_img {
+        width: 90%;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .container_img {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+}

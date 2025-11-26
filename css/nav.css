@@ -1,0 +1,56 @@
+/* para que todas as margens e o deslize x (direita e esquerda) sumam */
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* definindo a barra de navegação */
+.nav {
+    background-color: black;
+    width: 100vw;
+    height: 3em;
+    display: flex; flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20%;
+}
+
+/* definindo as fontes, cor e a tensidade dos links da barra de navegação */
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.5s ease;
+    border-bottom: 3px solid transparent;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+/* definindo a cor dos links da barra de navegação quando o mouse passar por cima */
+.nav a:hover {
+color: #5e5e5e;
+}
+
+/* media query para tablets ou telas menores */
+@media (max-width: 900px) {
+    .nav {
+        gap: 5%;
+        font-size: 14px;
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+}
+
+/* media query para celulares */
+@media (max-width: 500px) {
+  .nav {
+        gap: 2%;
+  }
+
+  .nav a {
+        font-size: 13px;
+    }
+}

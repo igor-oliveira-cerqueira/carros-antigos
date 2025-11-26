@@ -1,0 +1,65 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* definindo o alinhamento dos itens*/
+.bloco_contato {
+    display: flex; flex-wrap: wrap;
+    flex-direction: column;
+}
+
+/* posição e tamanho do bloco de contato */
+.bloco_contato {
+    margin-top: 40px;
+    padding: 5%;
+    width: 50%; 
+    height: 30%;
+    box-sizing: border-box;
+}
+
+/* cor, borda e arredondamento do bloco de contato */
+.bloco_contato {
+    background-color: #897B7B;
+    border: black solid 2px;
+    border-radius: 2px;
+}
+
+/* fonte, o tamanho e o espaçamento do texto do bloco de contato */
+.bloco_contato {
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: left;
+    font-size: 16px;
+    line-height: 40px;
+}
+
+/* media query para laptops */
+@media (max-width: 1200px) {
+    .bloco_contato {
+        width: 90%;
+        padding: 4%;
+        margin-top: 32px;
+        line-height: 32px;
+        font-size: 12px;
+    }
+}
+
+/* media query para tablets */
+@media (max-width: 900px) {
+    .bloco_contato {
+        max-width: 90%;
+        padding: 3%;
+        margin-top: 24px;
+        line-height: 28px;
+        font-size: 10px;
+    }
+}
+
+/* media query para celulares */
+@media (max-width: 500px) {
+    .bloco_contato {
+        font-size: 10px;
+    }
+}

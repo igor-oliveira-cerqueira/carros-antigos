@@ -1,0 +1,11 @@
+/* para que todas as margens e o deslize x (direita e esquerda) sumam */
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* tamanho da imagem em relação ao container */
+img {
+    width: 100%;
+}

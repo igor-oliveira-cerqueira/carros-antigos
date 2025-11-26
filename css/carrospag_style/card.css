@@ -1,0 +1,63 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* tamanho, cor, borda e margem do card do carro */
+.card {
+    margin: 2% 2%;
+    border: black solid 2px;
+    max-height: 1200px;
+    min-height: 200px;
+    max-width: 1200px;
+    min-width: 200px;
+    padding: 2px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* fundo da imagem do carro */
+.background_carro_img {
+    background-color: #dff2f7;
+    display: flex;
+    justify-content: center;
+}
+
+/* botão de comprar */
+.botao_compre {
+    display: flex;  
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid black;
+    border-radius: 10px;
+    transition: 0.5s, color 0.2s;
+    background-color: #5e5e5e;
+   
+}
+
+/* efeito do botão de comprar quando o mouse passar por cima */
+.botao_compre:hover {
+    background: #e60000;
+    color: #fff;
+    }
+
+/* container da imagem do carro */
+.container_img_carro {
+    display: flex;
+    justify-content: center;
+    height: 100px;
+    width: 120px;
+}
+
+/* nome do carro */
+.dados_carro_banner{
+    background-color:black;
+    display: flex;
+    flex-direction:column;
+    height: 150px;
+    align-items: center;
+    
+}

@@ -1,0 +1,13 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* tamanho e a posição do container do meio */
+.container_middle_carrospag {
+    max-width: 100%;
+    display: flex; flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-between;
+}

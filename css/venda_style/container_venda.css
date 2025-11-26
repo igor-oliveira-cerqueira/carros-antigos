@@ -1,0 +1,43 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* container para a venda(bordas e posição dos itens) */
+.container_venda {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    height: 700px;
+    border:1px solid rgb(165, 165, 165) ;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Responsividade para tablets */
+@media (max-width: 900px) {
+    .container_venda {
+        flex-direction: column;
+        align-items: center;
+        min-width: 100px;
+        width: 98%;
+        padding: 10px 0;
+        height: auto;
+        max-height: none;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .container_venda {
+        flex-direction: column;
+        width: 100%;
+        min-width: unset;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+    }
+}

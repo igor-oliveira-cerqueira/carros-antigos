@@ -1,0 +1,60 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* container para as informações da venda(margem, posição e tamanho) */
+.container_info {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 75%;
+    margin-right: 30px;
+}
+
+/* estilo para o título */
+.titulo {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* estilo para a descrição */
+.descricao {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Responsividade para tablets */
+@media (max-width: 900px) {
+    .container_info {
+        width: 90%;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .container_info {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .descricao {
+        font-size: 14px;
+        margin-bottom: 15px;
+        padding: 0 12px 12px 12px;
+    }
+
+    .titulo {
+        font-size: 1.2em;
+        margin-bottom: 10px;
+    }
+}

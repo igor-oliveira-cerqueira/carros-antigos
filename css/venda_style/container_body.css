@@ -1,0 +1,27 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* adição de forma para o html e body, e linha para garantir que não haja rolagem horizontal */
+html, body {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* container para o corpo e organizar o conteudo */
+.container_body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .container_body {
+        padding: 10px 0;
+    }
+}

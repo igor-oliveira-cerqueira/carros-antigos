@@ -1,0 +1,18 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* definindo o tamanho e a margem da imagem*/
+.optimus {
+    max-width: 30%;
+    margin-top: 10px;
+}
+
+/* media query para tablets */
+@media (max-width: 900px) {
+    .optimus {
+        max-width: 50%;
+    }
+}

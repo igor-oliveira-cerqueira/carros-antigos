@@ -1,0 +1,21 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* definindo o tamanho e a posição do container do meio */
+.container_middle_entenda {
+    max-width: 100%;
+    display: flex; flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* definindo o tamanho e a margem da imagem*/
+.historia_selldream {
+    display: flex;
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+}

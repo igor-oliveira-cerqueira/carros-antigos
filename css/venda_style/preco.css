@@ -1,0 +1,64 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* estilo para o preço antes do desconto */
+.preco_antigo {
+    font-size: 16px;
+    color: #888;
+    text-decoration: line-through;
+}
+
+/* container do desconto(cor e tamanho) */
+.desconto {
+    background-color: #d4f5d4;
+    color: #2e7d32;
+    padding: 4px 8px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* estilo para o preço depois do desconto */
+.preco_atual {
+    font-size: 24px;
+    color: rgb(112, 112, 112);
+    font-weight: bold;
+}
+
+/* container para o preço dos produtos(posição, tamanho e margem) */
+.caixa_preco {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    background-color: #f8f8f8;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 91%;
+}
+
+/* Responsividade para tablets */
+@media (max-width: 900px) {
+    .caixa_preco {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .caixa_preco {
+        flex-direction: column;
+        gap: 8px;
+        padding: 8px;
+        width: 100%;
+    }
+    .preco_atual {
+        font-size: 18px;
+    }
+}

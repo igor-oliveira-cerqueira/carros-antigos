@@ -1,0 +1,54 @@
+/* para que todas as margens e o deslize x (direita e esquerda) sumam */
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* container do topo para organizar a imagem 1, 2 e 3 */
+.container_top {
+    max-height: 1200px;
+    min-height: 200px;
+    padding: 16px;
+    display: flex; flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* tamanho e a posição do container da imagem 1 */
+.container_top_img_1 {
+    width: 20%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+/* tamanho e a posição do container da imagem 2 */
+.container_top_img_2 {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* o tamanho e a posição do container da imagem 3 */
+.container_top_img_3 {
+    width: 20%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+/* media query para tablets ou telas menores */
+@media (max-width: 900px) {
+    .container_top {
+        padding: 8px;
+    }
+}
+
+/* media query para celulares */
+@media (max-width: 500px) {
+    .container_top {
+    padding: 4px;
+    }
+}

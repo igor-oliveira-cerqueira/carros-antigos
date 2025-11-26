@@ -1,0 +1,88 @@
+/* para que todas as margens sumam */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* botão de voltar para a home(posição, tamanho, borda, cor, texto e transição) */
+.btn-home {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    text-decoration: none;
+    color: #e60000;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #e60000;
+    border-radius: 4px;
+    transition: 0.5s, color 0.2s;
+    }
+
+/* efeito do botão de voltar para a home quando o mouse passar por cima */
+.btn-home:hover {
+    background: #e60000;
+    color: #fff;
+    }
+
+
+/* posição fixa do botão de voltar para a home */
+.btn-home {
+    position: absolute;
+    top: 20px;       
+    left: 20px;      
+    text-decoration: none;
+    color: #e60000;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #e60000;
+    border-radius: 4px;
+    transition: 0.5s, color 0.2s;
+}
+
+/* botão de comprar(tamanho, borda, cor, posição, texto e transição) */
+.botao {
+    padding: 20px 40px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s ease;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+/* estilo para o botão de comprar ao passar o mouse por cima */
+.botao:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+/* Responsividade para tablets */
+@media (max-width: 900px) {
+    .btn-home {
+        position: static;
+        margin-bottom: 1rem;
+        margin-top: 30%;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .btn-home {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .botao {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 400px) {
+    .btn-home {
+        margin-top: 30%;
+    }
+}
